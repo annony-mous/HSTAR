@@ -1,0 +1,4 @@
+numpy>=1.21
+
+# Optional: only needed when config.USE_GLOBAL_IP is True (public-IP lookup).
+# requests>=2.25
